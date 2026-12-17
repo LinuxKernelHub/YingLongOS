@@ -1,0 +1,23 @@
+# Git 隐私/敏感文件排除
+.git/
+*.token
+*token*
+*.secret
+*secret*
+*.password
+*password*
+*.env
+.env*
+credentials*
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.p12
+*.pfx
+*_credential*
+*.bak
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
